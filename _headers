@@ -7,3 +7,22 @@
   Cache-Control: public, max-age=31536000, immutable
 /js/*
   Cache-Control: public, max-age=31536000, immutable
+# cópias antigas do site: continuam guardadas, mas fora da busca do Google
+/index2
+  X-Robots-Tag: noindex
+/index2.html
+  X-Robots-Tag: noindex
+/index%20-%20Copy
+  X-Robots-Tag: noindex
+/index%20-%20Copy.html
+  X-Robots-Tag: noindex
+/sitemap.html
+  X-Robots-Tag: noindex
+/sitemap
+  X-Robots-Tag: noindex
+/sitemap%20(1)
+  X-Robots-Tag: noindex
+/assets/mailer.php
+  X-Robots-Tag: noindex
+/debug.log
+  X-Robots-Tag: noindex
